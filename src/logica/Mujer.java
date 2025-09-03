@@ -20,7 +20,7 @@ public class Mujer extends Genero{
 		
 		int edad = mujer.getEdad();
 		
-		if (condiciones(peso, altura, edad) == true) {
+		if (condiciones(peso, altura, edad)) {
 			tmb = (float) (88.362 + (13.397 * peso) + (4.799 * altura) - (5.677 * edad));
 			
 		} 
