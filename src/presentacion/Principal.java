@@ -9,9 +9,9 @@ public class Principal {
 	public Principal() {
 		
 		//inicializando una instancia de la clase mujer
-		Mujer alex = new Mujer(10, 140, 16);
+		Mujer alex = new Mujer(40, 140, 16);
 		Hombre steve = new Hombre(110, 195, 16);
-		Mujer eve =  new Mujer(50, 40, 16);
+		Mujer eve =  new Mujer(50, 100, 15);
 		
 		try {
 			float alextmb = alex.calcularTMB(alex);
@@ -21,9 +21,11 @@ public class Principal {
 			System.out.println("El TMB de la persona alex es: " + alextmb);
 			System.out.println("El TMB de la persona steve es: " + stevetmb);
 			
-			//probando el error de altura
+			//probando excepciones de edad
 			float evetmb = eve.calcularTMB(eve);
 			System.out.println("El TMB de la persona eve es: " + evetmb);
+			
+			
 			
 		} catch (DatosException e) {
 			e.printStackTrace();

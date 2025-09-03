@@ -37,12 +37,15 @@ public class Mujer extends Genero{
 		if (peso < 40 && peso > 80) {
 			puedecalcular = false;
 			throw new DatosException("peso");
+			
 		} else if (altura < 140 && altura > 180) {
 			puedecalcular = false;
 			throw new DatosException("altura");
+			
 		} else if (edad <= 15) {
 			puedecalcular = false;
 			throw new DatosException("edad");
+			
 		}
 		return puedecalcular;
 	}
