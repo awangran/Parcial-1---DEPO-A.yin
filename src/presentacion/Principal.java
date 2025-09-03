@@ -11,7 +11,7 @@ public class Principal {
 		//inicializando una instancia de la clase mujer
 		Mujer alex = new Mujer(40, 140, 16);
 		Hombre steve = new Hombre(110, 195, 16);
-		Mujer eve =  new Mujer(50, 100, 15);
+		Mujer eve =  new Mujer(10, 100, 15);
 		
 		try {
 			float alextmb = alex.calcularTMB(alex);
@@ -33,6 +33,8 @@ public class Principal {
 		
 		
 	};
+
+	
 	
 	public static void main(String[] args) {
 		new Principal();

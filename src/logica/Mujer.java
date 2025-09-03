@@ -34,11 +34,11 @@ public class Mujer extends Genero{
 	public boolean condiciones(float peso, float altura, int edad) throws DatosException {
 		boolean puedecalcular = true;
 		
-		if (peso < 40 && peso > 80) {
+		if (peso < 40 || peso > 80) {
 			puedecalcular = false;
 			throw new DatosException("peso");
 			
-		} else if (altura < 140 && altura > 180) {
+		} else if (altura < 140 || altura > 180) {
 			puedecalcular = false;
 			throw new DatosException("altura");
 			
