@@ -38,9 +38,9 @@ public abstract class Genero {
 		this.edad = edad;
 	}
 	
-	public abstract float calcularTMB(float peso, float altura, int edad);
+	public abstract float calcularTMB(Genero genero) throws DatosException;
 	
-	public abstract boolean condiciones(float peso, float altura, int edad);
+	public abstract boolean condiciones(float peso, float altura, int edad) throws DatosException;
 
 	
 }
